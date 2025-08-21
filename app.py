@@ -10,6 +10,7 @@ import ast
 
 def load_artifacts():
     """Loads all the pre-trained model artifacts from the 'models' directory."""
+   
     MODELS_DIR = './models'
     
     # Load Content-Based model components
